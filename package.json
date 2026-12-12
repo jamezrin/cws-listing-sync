@@ -1,6 +1,6 @@
 {
   "name": "cws-listing-sync",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Syncs a directory of store listing content to the Chrome Web Store Developer Dashboard. Knows nothing about what is in it.",
   "license": "Apache-2.0",
   "type": "module",
