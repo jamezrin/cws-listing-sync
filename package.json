@@ -5,7 +5,7 @@
   "license": "Apache-2.0",
   "type": "module",
   "bin": {
-    "store-sync": "./src/cli.mjs"
+    "store-sync": "src/cli.mjs"
   },
   "exports": {
     ".": {
